@@ -2,10 +2,12 @@ Welcome to the MERN2024 wiki!
 
 TO RUN
 cd into "backend" 
+run command "npm install --force" 
 in the terminal type in " npm start " to start the server
 
 Than 
 cd into "frontend"
+run command "npm install --force" 
 in the terminal type in "npm start " to start the webpage 
 it should run on port 400 
 https://localhost:4000
