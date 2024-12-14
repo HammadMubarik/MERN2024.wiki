@@ -1,11 +1,11 @@
 Welcome to the MERN2024 wiki!
 
 TO RUN
-cd into "BACKEND" 
+cd into "backend" 
 in the terminal type in " npm start " to start the server
 
 Than 
-cd into "my-app"
+cd into "frontend"
 in the terminal type in "npm start " to start the webpage 
 it should run on port 400 
 https://localhost:4000
